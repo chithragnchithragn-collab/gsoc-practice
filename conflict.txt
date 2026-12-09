@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Welcome to github
+=======
+Welcome to open source
+>>>>>>> developer-branch
